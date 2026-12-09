@@ -1,17 +1,75 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Mi Entrenamiento</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Entrenamiento</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:15px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+button{
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#0d6efd;
+    color:white;
+}
+input{
+    padding:8px;
+    width:80px;
+}
+</style>
 </head>
+
 <body>
-  <h1>💪 Mi Entrenamiento</h1>
 
-  <h2>Pecho + Bíceps</h2>
+<h1>💪 Entrenamiento de Hoy</h1>
 
-  <p>✅ Press banca</p>
-  <p>✅ Aperturas</p>
-  <p>✅ Curl martillo</p>
+<div class="card">
+<h2>Pecho + Bíceps</h2>
+</div>
 
-  <button>🔄 Cambiar ejercicio</button>
+<div class="card">
+<h3>🏋️ Press Banca</h3>
+
+<p>Peso:</p>
+<input type="number" placeholder="Kg">
+
+<p>Reps:</p>
+<input type="number" placeholder="12">
+
+<br><br>
+
+<button>▶️ Video</button>
+<button>🔄 Cambiar</button>
+</div>
+
+<div class="card">
+<h3>🏋️ Aperturas</h3>
+
+<button>▶️ Video</button>
+<button>🔄 Cambiar</button>
+</div>
+
+<div class="card">
+<h3>🏋️ Curl Martillo</h3>
+
+<button>▶️ Video</button>
+<button>🔄 Cambiar</button>
+</div>
+
 </body>
 </html>
